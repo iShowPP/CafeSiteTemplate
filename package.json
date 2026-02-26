@@ -1,0 +1,16 @@
+{
+  "name": "noir-kitchen",
+  "version": "1.0.0",
+  "description": "Noir Kitchen — Premium AI Restaurant Website",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "stripe": "^14.14.0"
+  }
+}

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1a0a0e"/>
+      <stop offset="100%" stop-color="#0B0B0D"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.3" cy="0.4" r="0.6">
+      <stop offset="0%" stop-color="#C8102E" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="transparent"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect width="800" height="600" fill="url(#glow)"/>
+  <circle cx="250" cy="230" r="180" fill="none" stroke="#C8102E" stroke-width="0.5" opacity="0.4"/>
+  <circle cx="250" cy="230" r="120" fill="none" stroke="#C8102E" stroke-width="0.3" opacity="0.25"/>
+  <line x1="100" y1="400" x2="700" y2="400" stroke="rgba(255,255,255,0.06)" stroke-width="0.5"/>
+  <line x1="100" y1="430" x2="500" y2="430" stroke="rgba(255,255,255,0.04)" stroke-width="0.5"/>
+  <polygon points="450,100 700,350 450,350" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="0.5"/>
+  <text x="120" y="520" font-family="Inter, sans-serif" font-size="11" fill="rgba(255,255,255,0.15)" letter-spacing="0.2em">TRANSCENDENCE</text>
+</svg>

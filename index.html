@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Noir Kitchen — Fine Dining Experience</title>
+  <meta name="description"
+    content="Noir Kitchen — An extraordinary fine dining experience. Book your table today and explore our seasonal menu crafted by Executive Chef Marcus Dubois.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- ═══ LOADER ═══ -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">N</div>
+      <div class="loader-text">Noir Kitchen</div>
+      <div class="loader-bar">
+        <div class="loader-bar-fill"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══ NAV ═══ -->
+  <nav id="navbar">
+    <a href="#" class="nav-logo">
+      <span class="nav-logo-mark">N</span>
+      <span class="nav-logo-text">Noir Kitchen</span>
+    </a>
+    <div class="nav-links" id="navLinks">
+      <a href="#story" class="nav-link">Our Story</a>
+      <a href="#menu" class="nav-link">Menu</a>
+      <a href="#experience" class="nav-link">Experience</a>
+      <a href="#contact" class="nav-link">Contact</a>
+      <a href="booking.html" class="nav-link nav-cta">Reserve a Table</a>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ═══ HERO ═══ -->
+  <section id="hero" class="section-hero">
+    <div class="hero-bg">
+      <div class="hero-overlay"></div>
+      <div class="hero-particles" id="heroParticles"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge" data-scroll-fade>Est. 2019</div>
+      <h1 class="hero-title" data-scroll-fade>
+        <span class="hero-line">Where</span>
+        <span class="hero-line hero-line--accent">Darkness</span>
+        <span class="hero-line">Meets <em>Flavor</em></span>
+      </h1>
+      <p class="hero-subtitle" data-scroll-fade>An extraordinary culinary journey through seasonal ingredients,
+        artisanal techniques, and unforgettable moments.</p>
+      <div class="hero-actions" data-scroll-fade>
+        <a href="booking.html" class="btn btn-primary">Reserve Your Table</a>
+        <a href="#menu" class="btn btn-ghost">Explore Menu</a>
+      </div>
+      <div class="hero-scroll-hint" data-scroll-fade>
+        <span>Scroll to discover</span>
+        <div class="scroll-arrow"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ MARQUEE ═══ -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>✦ Michelin Recommended</span>
+      <span>✦ Seasonal Ingredients</span>
+      <span>✦ 200+ Wine Selection</span>
+      <span>✦ Private Dining</span>
+      <span>✦ Valet Parking</span>
+      <span>✦ Chef's Table Experience</span>
+      <span>✦ Michelin Recommended</span>
+      <span>✦ Seasonal Ingredients</span>
+      <span>✦ 200+ Wine Selection</span>
+      <span>✦ Private Dining</span>
+      <span>✦ Valet Parking</span>
+      <span>✦ Chef's Table Experience</span>
+    </div>
+  </div>
+
+  <!-- ═══ STORY ═══ -->
+  <section id="story" class="section-story">
+    <div class="story-grid">
+      <div class="story-text">
+        <span class="section-label" data-scroll-reveal>Our Story</span>
+        <h2 class="section-title" data-scroll-reveal>A Legacy of <br><em>Culinary Excellence</em></h2>
+        <p class="story-body" data-scroll-reveal>Born from a passion for the extraordinary, Noir Kitchen was founded in
+          2019 by Executive Chef Marcus Dubois. Trained at Le Cordon Bleu Paris and honed in Michelin-starred kitchens
+          across Europe, Chef Dubois envisioned a dining experience where every dish tells a story.</p>
+        <p class="story-body" data-scroll-reveal>Our philosophy is simple: <strong>respect the ingredient, elevate the
+            experience</strong>. Every plate that leaves our kitchen is a canvas — an interplay of texture, flavor, and
+          visual artistry that transforms a meal into a memory.</p>
+        <div class="story-stats" data-scroll-reveal>
+          <div class="stat">
+            <span class="stat-number" data-count="15">0</span>
+            <span class="stat-label">Years of Experience</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number" data-count="200">0</span>
+            <span class="stat-label">Wine Selection</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number" data-count="50000">0</span>
+            <span class="stat-label">Guests Served</span>
+          </div>
+        </div>
+      </div>
+      <div class="story-visual" data-scroll-reveal>
+        <div class="story-image-wrapper">
+          <img src="assets/restaurant-interior.png" alt="Noir Kitchen Interior" class="story-image" loading="lazy">
+          <div class="story-image-frame"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ AI MENU ═══ -->
+  <section id="menu" class="section-menu">
+    <div class="menu-header">
+      <span class="section-label" data-scroll-reveal>The Menu</span>
+      <h2 class="section-title" data-scroll-reveal>Seasonal <em>Artistry</em></h2>
+      <p class="section-subtitle" data-scroll-reveal>Each dish is a masterpiece, crafted with locally-sourced
+        ingredients and global inspiration.</p>
+    </div>
+
+    <!-- AI Recommendation -->
+    <div class="ai-recommend" data-scroll-reveal>
+      <div class="ai-recommend-header">
+        <div class="ai-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M12 2L2 7l10 5 10-5-10-5z" />
+            <path d="M2 17l10 5 10-5" />
+            <path d="M2 12l10 5 10-5" />
+          </svg>
+        </div>
+        <div>
+          <h3 class="ai-recommend-title">AI Sommelier</h3>
+          <p class="ai-recommend-desc">Tell us your preferences and get a personalized menu recommendation</p>
+        </div>
+      </div>
+      <div class="ai-recommend-form">
+        <div class="ai-tags" id="aiTags">
+          <button class="ai-tag" data-pref="bold">Bold Flavors</button>
+          <button class="ai-tag" data-pref="light">Light & Fresh</button>
+          <button class="ai-tag" data-pref="umami">Umami Rich</button>
+          <button class="ai-tag" data-pref="sweet">Sweet Endings</button>
+          <button class="ai-tag" data-pref="spicy">Spicy</button>
+          <button class="ai-tag" data-pref="seafood">Seafood</button>
+          <button class="ai-tag" data-pref="vegetarian">Vegetarian</button>
+          <button class="ai-tag" data-pref="wine">Wine Pairing</button>
+        </div>
+        <button class="btn btn-primary btn-ai" id="aiRecommendBtn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path
+              d="M12 2v4m0 12v4M4.93 4.93l2.83 2.83m8.48 8.48l2.83 2.83M2 12h4m12 0h4M4.93 19.07l2.83-2.83m8.48-8.48l2.83-2.83" />
+          </svg>
+          Get AI Recommendation
+        </button>
+      </div>
+      <div class="ai-result" id="aiResult" style="display:none;"></div>
+    </div>
+
+    <!-- Menu Categories -->
+    <div class="menu-tabs" data-scroll-reveal>
+      <button class="menu-tab active" data-cat="starters">Starters</button>
+      <button class="menu-tab" data-cat="mains">Mains</button>
+      <button class="menu-tab" data-cat="desserts">Desserts</button>
+      <button class="menu-tab" data-cat="drinks">Drinks</button>
+    </div>
+
+    <div class="menu-grid" id="menuGrid">
+      <!-- Populated by JS -->
+    </div>
+  </section>
+
+  <!-- ═══ EXPERIENCE ═══ -->
+  <section id="experience" class="section-experience">
+    <div class="exp-header">
+      <span class="section-label" data-scroll-reveal>The Experience</span>
+      <h2 class="section-title" data-scroll-reveal>More Than <em>A Meal</em></h2>
+    </div>
+    <div class="exp-cards">
+      <div class="exp-card" data-scroll-reveal>
+        <div class="exp-card-icon">🍷</div>
+        <h3>Wine Tastings</h3>
+        <p>Monthly curated wine flights with our award-winning sommelier Elena Vasquez. Explore rare vintages from
+          around the world.</p>
+      </div>
+      <div class="exp-card" data-scroll-reveal>
+        <div class="exp-card-icon">👨‍🍳</div>
+        <h3>Chef's Table</h3>
+        <p>An intimate 8-course tasting experience at our kitchen counter. Watch Chef Dubois craft each course
+          exclusively for you.</p>
+      </div>
+      <div class="exp-card" data-scroll-reveal>
+        <div class="exp-card-icon">🎉</div>
+        <h3>Private Events</h3>
+        <p>Our Velvet Room accommodates up to 40 guests for celebrations, corporate events, and milestone moments.</p>
+      </div>
+      <div class="exp-card" data-scroll-reveal>
+        <div class="exp-card-icon">🌿</div>
+        <h3>Farm to Table</h3>
+        <p>We partner with local organic farms within 50 miles, ensuring the freshest seasonal ingredients on every
+          plate.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ BOOKING CTA ═══ -->
+  <section class="section-cta" id="bookingCta">
+    <div class="cta-content" data-scroll-reveal>
+      <span class="section-label">Reserve</span>
+      <h2 class="section-title">Your Table <em>Awaits</em></h2>
+      <p class="section-subtitle">Experience the magic of Noir Kitchen. Book your table today with a $25 refundable
+        deposit and secure an unforgettable evening.</p>
+      <a href="booking.html" class="btn btn-primary btn-lg">Book Now</a>
+    </div>
+  </section>
+
+  <!-- ═══ TESTIMONIALS ═══ -->
+  <section class="section-testimonials" id="testimonials">
+    <div class="test-header">
+      <span class="section-label" data-scroll-reveal>Reviews</span>
+      <h2 class="section-title" data-scroll-reveal>What Our <em>Guests Say</em></h2>
+    </div>
+    <div class="test-grid">
+      <div class="test-card" data-scroll-reveal>
+        <div class="test-stars">★★★★★</div>
+        <p>"An absolutely transcendent dining experience. The Wagyu tartare was unlike anything I've ever tasted. Chef
+          Dubois is a true artist."</p>
+        <div class="test-author">
+          <div class="test-avatar">JR</div>
+          <div><strong>James Rothwell</strong><span>Food Critic, The Daily Palette</span></div>
+        </div>
+      </div>
+      <div class="test-card" data-scroll-reveal>
+        <div class="test-stars">★★★★★</div>
+        <p>"We celebrated our anniversary here and it was pure magic. The ambiance, the service, and the chocolate
+          soufflé — perfection."</p>
+        <div class="test-author">
+          <div class="test-avatar">SM</div>
+          <div><strong>Sarah & Michael</strong><span>Anniversary Dinner</span></div>
+        </div>
+      </div>
+      <div class="test-card" data-scroll-reveal>
+        <div class="test-stars">★★★★★</div>
+        <p>"The Chef's Table experience is worth every penny. Watching Marcus create each course while explaining his
+          philosophy was extraordinary."</p>
+        <div class="test-author">
+          <div class="test-avatar">AK</div>
+          <div><strong>Amanda Kim</strong><span>Chef's Table Guest</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CONTACT ═══ -->
+  <section id="contact" class="section-contact">
+    <div class="contact-grid">
+      <div class="contact-info" data-scroll-reveal>
+        <span class="section-label">Find Us</span>
+        <h2 class="section-title">Visit <em>Noir Kitchen</em></h2>
+        <div class="contact-details">
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div>
+              <strong>Location</strong>
+              <p>42 Rue de la Gastronomie<br>Downtown District</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">🕐</div>
+            <div>
+              <strong>Hours</strong>
+              <p>Tue–Sun: 11:30am – 2:30pm<br>Dinner: 6:00pm – 11:00pm<br>Closed Mondays</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📞</div>
+            <div>
+              <strong>Reservations</strong>
+              <p>+1 (555) 742-8900<br>hello@noirkitchen.com</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="contact-map" data-scroll-reveal>
+        <div class="map-placeholder">
+          <div class="map-pin">📍</div>
+          <div class="map-label">Noir Kitchen</div>
+          <div class="map-grid"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">N</div>
+        <p>Noir Kitchen — Fine Dining</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="Facebook">FB</a>
+          <a href="#" aria-label="Twitter">TW</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Navigate</h4>
+        <a href="#story">Our Story</a>
+        <a href="#menu">Menu</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-links">
+        <h4>Dine</h4>
+        <a href="booking.html">Reserve a Table</a>
+        <a href="#">Private Events</a>
+        <a href="#">Gift Cards</a>
+        <a href="#">Wine Club</a>
+      </div>
+      <div class="footer-links">
+        <h4>Legal</h4>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Accessibility</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 Noir Kitchen. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ═══ CHAT WIDGET ═══ -->
+  <div id="chatWidget" class="chat-widget">
+    <button class="chat-toggle" id="chatToggle" aria-label="Open Chat">
+      <svg class="chat-icon-open" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+        stroke-width="2">
+        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+      </svg>
+      <svg class="chat-icon-close" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+        stroke-width="2" style="display:none;">
+        <line x1="18" y1="6" x2="6" y2="18" />
+        <line x1="6" y1="6" x2="18" y2="18" />
+      </svg>
+      <span class="chat-badge">AI</span>
+    </button>
+    <div class="chat-panel" id="chatPanel">
+      <div class="chat-header">
+        <div class="chat-header-info">
+          <div class="chat-avatar">AI</div>
+          <div>
+            <div class="chat-header-title">Noir Concierge</div>
+            <div class="chat-header-status">● Online</div>
+          </div>
+        </div>
+        <button class="chat-minimize" id="chatMinimize">—</button>
+      </div>
+      <div class="chat-messages" id="chatMessages">
+        <div class="chat-msg chat-msg--bot">
+          <div class="chat-msg-avatar">AI</div>
+          <div class="chat-msg-bubble">Welcome to Noir Kitchen! 🌟 I'm your AI concierge. Ask me about our menu, hours,
+            reservations, or anything else!</div>
+        </div>
+      </div>
+      <div class="chat-quick-actions" id="chatQuickActions">
+        <button class="chat-quick" data-msg="What's on the menu?">Menu</button>
+        <button class="chat-quick" data-msg="What are your hours?">Hours</button>
+        <button class="chat-quick" data-msg="I'd like to book a table">Book</button>
+        <button class="chat-quick" data-msg="Where are you located?">Location</button>
+      </div>
+      <div class="chat-input-area">
+        <input type="text" id="chatInput" class="chat-input" placeholder="Type a message..." autocomplete="off">
+        <button class="chat-send" id="chatSend" aria-label="Send">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- GSAP from CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="main.js"></script>
+  <script src="chat.js"></script>
+</body>
+
+</html>
